@@ -1,0 +1,39 @@
+menu:
+  首页: / || anzhiyu-icon-house
+  文章: /archives/ || anzhiyu-icon-box-archive
+  分类: /categories/ || anzhiyu-icon-shapes
+  标签: /tags/ || anzhiyu-icon-tags
+  关于: /about/ || anzhiyu-icon-paper-plane
+avatar:
+  img: /images/avatar.svg
+  effect: false
+local_search:
+  enable: true
+  preload: true
+subtitle:
+  enable: false
+home_top:
+  enable: true
+  title: 汽车标准
+  subTitle: 解读与工程应用
+  siteText: 汽车标准解读
+  category:
+    - name: 标准图解
+      path: /categories/汽车标准图解/
+      class: blue
+      icon: anzhiyu-icon-book
+    - name: 氙灯老化
+      path: /tags/氙灯老化/
+      class: red
+      icon: anzhiyu-icon-fire
+    - name: 内饰材料
+      path: /tags/内饰材料/
+      class: green
+      icon: anzhiyu-icon-book
+  banner:
+    tips: 汽车标准图解 · 第3期
+    title: 福特 BO 116-01
+    image: /images/ford-bo116-01.png
+    link: /posts/ford-bo116-01/
+diytitle:
+  enable: false

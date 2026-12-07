@@ -1,0 +1,20 @@
+title: 汽车标准解读
+subtitle: 读懂汽车材料标准，连接试验与工程应用
+description: 分享汽车主机厂材料标准、老化试验方法及工程应用解读。
+author: 汽车标准解读
+language: zh-CN
+timezone: Asia/Shanghai
+url: https://cherryzhang1903-cloud.github.io
+root: /
+permalink: posts/:title/
+theme: anzhiyu
+source_dir: source
+public_dir: public
+skip_render: []
+index_generator:
+  path: ''
+  per_page: 10
+  order_by: -date
+search:
+  path: search.xml
+  field: post
